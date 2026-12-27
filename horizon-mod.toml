@@ -1,0 +1,13 @@
+﻿id = "mcwifipnp"
+name = "高级联机设置"
+version = "0.3.1"
+description = "按原版 mcwifipnp 还原多人游戏设置：世界选项内入口，支持局域网开关、命令使用权限、端口、最大玩家数、白名单与强制游戏模式；正版验证/UPnP/IP/MOTD 灰显标注当前接口不支持。"
+authors = ["NCLR community"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "914c975f9e9d802cae0cf9a8877d746bfad8ee28030185fd88fc9684aa61813b9625d5848b474d31a802ef2e60cf88ccffea28ebaca6205a71c87dbed9879ba1"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
